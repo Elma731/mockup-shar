@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shortlets by Shar | Curated Luxury Stays Across Abuja and Lagos</title>
+  <meta name="description" content="Shortlets by Shar curates premium high-entertainment serviced apartments across Abuja and Lagos, featuring PS5, snooker, saunas and smart home tech." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Inter:wght@300;400;500&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Scroll To Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">&#8593;</button>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo" aria-label="Shortlets by Shar — Home">
+      <div class="logo-mark">
+        <svg width="46" height="46" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="23" cy="23" r="22" stroke="#C8A96A" stroke-width="0.8"/>
+          <circle cx="23" cy="23" r="21" stroke="#C8A96A" stroke-width="0.2" stroke-dasharray="2 3"/>
+          <text x="23" y="29.5" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="17" font-weight="400" fill="#C8A96A" letter-spacing="1.5">SB</text>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-shortlets">SHORTLETS</span>
+        <span class="logo-byshar">by Shar</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#properties">Stays</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#amenities">Amenities</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="btn-enquire">Book a Stay</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">&#10005;</button>
+    <div class="mobile-logo">
+      <span class="logo-shortlets">SHORTLETS</span>
+      <span class="logo-byshar">by Shar</span>
+    </div>
+    <ul>
+      <li><a href="#properties" class="mobile-link">Stays</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#amenities" class="mobile-link">Amenities</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+    <div class="mobile-footer">
+      <a href="https://instagram.com/shortletsbyshar" target="_blank" rel="noopener" class="mobile-insta">@shortletsbyshar</a>
+      <span class="mobile-cities">Abuja &nbsp;·&nbsp; Lagos</span>
+    </div>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-panels">
+      <div class="hero-panel hero-panel--left">
+        <img src="https://images.unsplash.com/photo-1617104678098-de229db51175?w=800&q=80" alt="Luxury serviced apartment interior" loading="eager" />
+      </div>
+      <div class="hero-panel hero-panel--center">
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80" alt="Premium short-let apartment living room" loading="eager" />
+      </div>
+      <div class="hero-panel hero-panel--right">
+        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80" alt="High-end apartment bedroom" loading="eager" />
+      </div>
+    </div>
+
+    <!-- Large monogram watermark -->
+    <div class="hero-monogram" aria-hidden="true">SB</div>
+
+    <div class="hero-heading">
+      <div class="hero-label-top">
+        <span>CURATED LUXURY STAYS &nbsp;&middot;&nbsp; ABUJA &amp; LAGOS</span>
+      </div>
+      <h1>SHORTLETS<br><em>BY SHAR</em></h1>
+    </div>
+
+    <div class="hero-bottom">
+      <div class="hero-cities">
+        <span class="city-pill">Abuja</span>
+        <span class="city-slash">/</span>
+        <span class="city-pill">Lagos</span>
+      </div>
+      <div class="hero-scroll-wrap">
+        <div class="hero-gold-line"></div>
+        <span class="scroll-label">SCROLL</span>
+        <div class="scroll-indicator">
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+      <div class="hero-handle">
+        <span>@shortletsbyshar</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ AMENITY DIVIDER ═══ -->
+  <div class="amenity-divider">
+    <div class="ad-rule"></div>
+    <div class="ad-content">
+      <span class="ad-item">PlayStation 5</span>
+      <span class="ad-sep">◆</span>
+      <span class="ad-item">En-Suite Sauna</span>
+      <span class="ad-sep">◆</span>
+      <span class="ad-item">Smart Home</span>
+      <span class="ad-sep">◆</span>
+      <span class="ad-item">Snooker Lounge</span>
+      <span class="ad-sep">◆</span>
+      <span class="ad-item">Abuja &amp; Lagos</span>
+      <span class="ad-sep">◆</span>
+      <span class="ad-item">24/7 Essentials</span>
+    </div>
+    <div class="ad-rule"></div>
+  </div>
+
+  <!-- ═══ VISION SPLIT ═══ -->
+  <section class="vision" id="about">
+    <div class="vision-image">
+      <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=1200&q=80" alt="Curated luxury apartment interior" loading="lazy" />
+      <div class="vision-img-caption">
+        <div class="vic-line"></div>
+        <span>The Jahi Penthouse, Abuja</span>
+      </div>
+    </div>
+    <div class="vision-content">
+      <span class="section-label">OUR STORY</span>
+      <h2>A VISION OF<br><em>ELEVATED</em><br>LIVING</h2>
+      <div class="gold-divider"></div>
+      <p>To curate a portfolio of distinct, high-end serviced apartments that harmonise luxury, entertainment and comfort, creating unforgettable stays across Abuja and Lagos.</p>
+      <p class="vision-p2">Every property hand-picked. Every detail considered.<br>Every stay, a memory worth returning for.</p>
+      <a href="#contact" class="btn-outline">Book a Stay</a>
+    </div>
+  </section>
+
+  <!-- ═══ FEATURES OVERLAY ═══ -->
+  <section class="features" id="amenities">
+    <div class="features-bg">
+      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1600&q=80" alt="Luxury apartment interior" loading="lazy" />
+      <div class="features-overlay"></div>
+    </div>
+
+    <div class="features-inner">
+      <div class="feature-card" data-delay="0">
+        <span class="feature-num">(1)</span>
+        <h3>GAMING<br>&amp; LOUNGE</h3>
+        <p>Most properties feature a PlayStation 5 and an in-house snooker board.</p>
+      </div>
+      <div class="feature-card" data-delay="100">
+        <span class="feature-num">(2)</span>
+        <h3>PREMIUM<br>WELLNESS</h3>
+        <p>Select suites include an en-suite sauna room or a private mini-gym.</p>
+      </div>
+      <div class="feature-card" data-delay="200">
+        <span class="feature-num">(3)</span>
+        <h3>SMART HOME<br>TECH</h3>
+        <p>Smart locks for seamless self-check-in and multi-room smart TVs throughout.</p>
+      </div>
+      <div class="feature-card" data-delay="300">
+        <span class="feature-num">(4)</span>
+        <h3>MULTI-CITY<br>PORTFOLIO</h3>
+        <p>Curated luxury properties across both Abuja and Lagos.</p>
+      </div>
+      <div class="feature-card" data-delay="400">
+        <span class="feature-num">(5)</span>
+        <h3>24/7<br>ESSENTIALS</h3>
+        <p>Uninterrupted power, treated water and unlimited high-speed WiFi in every property.</p>
+      </div>
+    </div>
+
+    <div class="features-side-text">
+      <p>Our portfolio spans the finest neighbourhoods in Abuja and Lagos, each property hand-selected and curated to deliver an elevated experience for the modern luxury traveller.</p>
+      <div class="fst-sig">— Shortlets by Shar</div>
+    </div>
+  </section>
+
+  <!-- ═══ ENTERTAINMENT CENTERED ═══ -->
+  <section class="wellness" id="entertainment">
+    <div class="wellness-content">
+      <span class="section-label">AMENITIES</span>
+      <h2>ENTERTAINMENT<br>CENTERED<br><em class="gold-italic">AMENITIES</em></h2>
+      <div class="gold-divider"></div>
+      <p>From PlayStation 5 setups and snooker boards to en-suite saunas and private gyms, our apartments are loaded with premium features designed for the modern Abuja and Lagos lifestyle.</p>
+      <a href="#properties" class="btn-outline">Explore Properties</a>
+    </div>
+    <div class="wellness-images">
+      <div class="wellness-bg">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80" alt="Luxury apartment ambiance" loading="lazy" />
+      </div>
+      <div class="wellness-main">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80" alt="Modern entertainment lounge" loading="lazy" />
+      </div>
+      <div class="wellness-secondary">
+        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&q=80" alt="Premium wellness space" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROPERTIES ═══ -->
+  <section class="properties" id="properties">
+    <div class="properties-header">
+      <span class="section-label">OUR PORTFOLIO</span>
+      <h2>Available Properties</h2>
+      <div class="gold-divider"></div>
+    </div>
+
+    <div class="properties-grid">
+
+      <article class="property-card" data-delay="0">
+        <div class="property-img-wrap">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="The Jahi Penthouse Abuja" loading="lazy" />
+          <span class="property-badge">SHORT-LET</span>
+          <div class="property-city-tag">ABJ</div>
+        </div>
+        <div class="property-info">
+          <span class="property-type">Penthouse</span>
+          <h3 class="property-name">The Jahi Penthouse</h3>
+          <p class="property-location">Jahi, Abuja</p>
+          <div class="property-amenity-tags">
+            <span>PS5</span>
+            <span>Sauna</span>
+            <span>Smart Lock</span>
+          </div>
+          <div class="property-divider"></div>
+          <div class="property-bottom">
+            <span class="property-price">From <em>&#8358;260,000</em> / night</span>
+            <a href="#contact" class="property-link">BOOK &#8594;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="property-card" data-delay="150">
+        <div class="property-img-wrap">
+          <img src="https://images.unsplash.com/photo-1617104678098-de229db51175?w=800&q=80" alt="The Dawaki Residence Abuja" loading="lazy" />
+          <span class="property-badge">SHORT-LET</span>
+          <div class="property-city-tag">ABJ</div>
+        </div>
+        <div class="property-info">
+          <span class="property-type">Residence</span>
+          <h3 class="property-name">The Dawaki Residence</h3>
+          <p class="property-location">Dawaki, Abuja</p>
+          <div class="property-amenity-tags">
+            <span>PS5</span>
+            <span>Snooker</span>
+            <span>Smart TV</span>
+          </div>
+          <div class="property-divider"></div>
+          <div class="property-bottom">
+            <span class="property-price">From <em>&#8358;230,000</em> / night</span>
+            <a href="#contact" class="property-link">BOOK &#8594;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="property-card" data-delay="300">
+        <div class="property-img-wrap">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" alt="The Ikate Penthouse Lagos" loading="lazy" />
+          <span class="property-badge">SHORT-LET</span>
+          <div class="property-city-tag property-city-tag--lagos">LOS</div>
+        </div>
+        <div class="property-info">
+          <span class="property-type">Penthouse</span>
+          <h3 class="property-name">The Ikate Penthouse</h3>
+          <p class="property-location">Ikate, Lekki, Lagos</p>
+          <div class="property-amenity-tags">
+            <span>PS5</span>
+            <span>Mini-Gym</span>
+            <span>Premium</span>
+          </div>
+          <div class="property-divider"></div>
+          <div class="property-bottom">
+            <span class="property-price"><em>Contact for Pricing</em></span>
+            <a href="#contact" class="property-link">BOOK &#8594;</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══ QUOTE ═══ -->
+  <section class="quote-section">
+    <div class="quote-glyph" aria-hidden="true">&#10022;</div>
+    <div class="quote-line-top"></div>
+    <blockquote>
+      Where luxury living meets effortless entertainment,<br>
+      <em>curated across two cities with love.</em>
+    </blockquote>
+    <div class="quote-line-bottom"></div>
+    <p class="quote-sub">SHORTLETS BY SHAR &nbsp;&middot;&nbsp; ABUJA &amp; LAGOS</p>
+    <a href="https://instagram.com/shortletsbyshar" class="quote-insta" target="_blank" rel="noopener" aria-label="Shortlets by Shar on Instagram">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+      </svg>
+      @shortletsbyshar
+    </a>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="contact" id="contact">
+    <div class="contact-image">
+      <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80" alt="Luxury apartment entrance" loading="lazy" />
+      <div class="contact-img-overlay">
+        <div class="cio-inner">
+          <div class="cio-monogram">SB</div>
+          <span class="cio-name">Shortlets by Shar</span>
+          <span class="cio-cities">Abuja &nbsp;·&nbsp; Lagos</span>
+        </div>
+      </div>
+    </div>
+    <div class="contact-content">
+      <span class="section-label">GET IN TOUCH</span>
+      <h2>Begin Your<br><em>Stay With Us.</em></h2>
+      <p class="contact-body">Our team is ready to help you find the perfect curated luxury stay across Abuja or Lagos.</p>
+
+      <div class="contact-quick-links">
+        <a href="mailto:hello@shortletsbyshar.com" class="cql-item">
+          <span class="cql-label">Email</span>
+          <span class="cql-value">hello@shortletsbyshar.com</span>
+        </a>
+        <a href="tel:+2340000000000" class="cql-item">
+          <span class="cql-label">Phone</span>
+          <span class="cql-value">+234 000 000 0000</span>
+        </a>
+        <a href="https://instagram.com/shortletsbyshar" target="_blank" rel="noopener" class="cql-item">
+          <span class="cql-label">Instagram</span>
+          <span class="cql-value">@shortletsbyshar</span>
+        </a>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <input type="text" name="name" placeholder="Your Name" autocomplete="name" />
+          </div>
+          <div class="form-field">
+            <input type="email" name="email" placeholder="Email Address" autocomplete="email" />
+          </div>
+        </div>
+        <div class="form-field">
+          <input type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" />
+        </div>
+        <div class="form-field form-select-wrap">
+          <select name="property" id="propertySelect">
+            <option value="" disabled selected>Select a Property</option>
+            <option value="jahi">The Jahi Penthouse</option>
+            <option value="dawaki">The Dawaki Residence</option>
+            <option value="ikate">The Ikate Penthouse, Lagos</option>
+            <option value="other">Other Property</option>
+            <option value="general">General Enquiry</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <textarea name="message" placeholder="Tell us about your stay..." rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Enquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+            <circle cx="19" cy="19" r="18" stroke="#C8A96A" stroke-width="0.7"/>
+            <text x="19" y="24.5" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="14" font-weight="400" fill="#C8A96A" letter-spacing="1">SB</text>
+          </svg>
+          <div class="footer-logo-text">
+            <span class="logo-shortlets">SHORTLETS</span>
+            <span class="logo-byshar">by Shar</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Curated Luxury Stays<br>Across Abuja and Lagos</p>
+        <a href="https://instagram.com/shortletsbyshar" target="_blank" rel="noopener" class="footer-insta">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+          </svg>
+          @shortletsbyshar
+        </a>
+      </div>
+
+      <div class="footer-nav-cols">
+        <div class="footer-nav-col">
+          <span class="footer-col-label">Properties</span>
+          <nav class="footer-links">
+            <a href="#properties">Jahi Penthouse</a>
+            <a href="#properties">Dawaki Residence</a>
+            <a href="#properties">Lagos Penthouse</a>
+            <a href="#properties">All Properties</a>
+          </nav>
+        </div>
+        <div class="footer-nav-col">
+          <span class="footer-col-label">Company</span>
+          <nav class="footer-links">
+            <a href="#about">About Us</a>
+            <a href="#properties">Our Portfolio</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#contact">Contact Us</a>
+          </nav>
+        </div>
+        <div class="footer-nav-col">
+          <span class="footer-col-label">Contact</span>
+          <div class="footer-contact-info">
+            <p>hello@shortletsbyshar.com</p>
+            <p>Abuja &amp; Lagos, Nigeria</p>
+            <p>@shortletsbyshar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&#169; 2026 Shortlets by Shar. All rights reserved.</span>
+      <span>Privacy Policy &nbsp;&middot;&nbsp; Terms</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
